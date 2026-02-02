@@ -1,3 +1,5 @@
+//welcome.tsx
+
 import React from "react";
 import "./welcome.css";
 import { IonContent, IonIcon, IonPage } from "@ionic/react";

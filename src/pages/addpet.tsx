@@ -1,3 +1,5 @@
+//addpet.tsx
+
 import React, { useEffect, useState } from "react";
 import "./addpet.css";
 import { IonImg, IonContent, IonPage, IonButton } from "@ionic/react";

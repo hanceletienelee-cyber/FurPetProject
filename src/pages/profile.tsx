@@ -1,3 +1,5 @@
+//profile.tsx
+
 import React, { useEffect, useState } from 'react';
 import './adoptme.css';
 import { IonContent, IonPage } from '@ionic/react';

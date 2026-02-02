@@ -1,11 +1,11 @@
+//home.tsx
+
 import React, { useEffect, useState } from "react";
 import "./landingpage.css";
 import { IonContent, IonIcon, IonPage } from "@ionic/react";
-import welcomeImg from "../assets/welcomeImg2.jpg";
 import dog1 from "../assets/dog 1.png";
 import footprint1 from "../assets/footprint 1.png";
 import cat1 from "../assets/cat 1.png";
-import adoptionProcess from "../assets/Group 32.png";
 import { Link, useParams } from "react-router-dom";
 import firebase from "firebase/compat/app";
 import "firebase/compat/firestore";

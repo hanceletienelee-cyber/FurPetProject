@@ -1,3 +1,5 @@
+//explore.tsx
+
 import React, { useEffect, useState } from 'react';
 import './landingpage.css';
 import { IonContent, IonPage } from '@ionic/react';

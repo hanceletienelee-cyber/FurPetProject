@@ -1,3 +1,5 @@
+//adminAppointmentsupdate.tsx
+
 import React, { useEffect, useState } from 'react';
 import './style.css';
 import { IonContent, IonPage, IonCard, IonCardContent, IonButton } from '@ionic/react';
@@ -55,7 +57,6 @@ const AdminAppointmentsUpdate: React.FC = () => {
     const [users, setUsers] = useState<User | null>(null);
     const [petOwnerUsers, setPetOwnerUsers] = useState<User | null>(null);
     const [ownerUsers, setOwnerUsers] = useState<User | null>(null);
-    const [menuOpen, setMenuOpen] = useState(false);
     const [appointment, setAppointment] = useState<Appointment | null>(null);
 
     useEffect(() => {

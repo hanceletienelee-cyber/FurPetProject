@@ -1,7 +1,8 @@
+//signup.tsx
+
 import React, { useState } from "react";
 import "./signup.css";
 import { useIonToast, IonContent, IonPage, IonGrid } from "@ionic/react";
-import registerImage from "../assets/bbaebdf1499184fa6c34242ca25181bb 1.png";
 import { registerUser } from "../firebaseConfig";
 import { useHistory } from "react-router-dom";
 
