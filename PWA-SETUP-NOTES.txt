@@ -1,0 +1,13 @@
+FurPet PWA changes added:
+- dist/sw.js: simple service worker for offline caching
+- dist/manifest.json: updated manifest for FurPet installability
+- dist/index.html: service worker registration added
+
+Deploy the dist folder with Firebase Hosting:
+1. npm install -g firebase-tools
+2. firebase login
+3. firebase deploy
+
+For local testing:
+1. npx serve dist
+2. Open the site over http://localhost and check install prompt / Application tab in DevTools.

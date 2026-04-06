@@ -28,7 +28,7 @@
     "@types/react-router": "^5.1.20",
     "@types/react-router-dom": "^5.3.3",
     "bootstrap": "^5.3.3",
-    "firebase": "^12.8.0",
+    "firebase": "^10.8.1",
     "ionicons": "^7.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -52,6 +52,7 @@
     "terser": "^5.4.0",
     "typescript": "^5.1.6",
     "vite": "^5.0.0",
+    "vite-plugin-pwa": "^1.2.0",
     "vitest": "^0.34.6"
   },
   "description": "An Ionic project"

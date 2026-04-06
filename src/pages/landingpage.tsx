@@ -122,6 +122,33 @@ const LandingPage: React.FC = () => {
     logUserActivity("User in Landing Page");
   }, [userID]);
 
+  const [subscriberCount, setSubscriberCount] = useState<number | null>(null);
+  const [subscriberError, setSubscriberError] = useState<string>("");
+
+  useEffect(() => {
+    const loadSubscriberCount = async () => {
+      try {
+        setSubscriberError("");
+
+        const res = await fetch(
+          "https://YOUR_REGION-YOUR_PROJECT_ID.cloudfunctions.net/getKitSubscriberCount"
+        );
+
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+
+        const data = await res.json();
+        setSubscriberCount(data.subscriberCount ?? 0);
+      } catch (error) {
+        console.error("Failed to load Kit subscriber count:", error);
+        setSubscriberError("Unable to load subscriber count.");
+      }
+    };
+
+    loadSubscriberCount();
+  }, []);
+
   return (
     <IonPage>
       <IonContent>
